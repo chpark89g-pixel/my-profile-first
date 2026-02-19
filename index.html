@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Park Chang Hyun — Machine Vision Developer & Entrepreneur</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            dark: '#0a0a0f',
+            surface: '#12121a',
+            accent: '#6366f1',
+            'accent-light': '#818cf8',
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body { background-color: #0a0a0f; }
+    .fade-in {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+    }
+    .fade-in.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body class="text-gray-300 font-sans antialiased">
+
+  <!-- Navigation -->
+  <nav class="fixed top-0 w-full z-50 bg-dark/80 backdrop-blur-md border-b border-white/5">
+    <div class="max-w-5xl mx-auto px-6 py-4 flex items-center justify-between">
+      <a href="#hero" class="text-white font-bold text-lg tracking-tight">PCH</a>
+      <div class="hidden sm:flex gap-8 text-sm">
+        <a href="#about" class="hover:text-accent-light transition-colors">About</a>
+        <a href="#stack" class="hover:text-accent-light transition-colors">Stack</a>
+        <a href="#projects" class="hover:text-accent-light transition-colors">Projects</a>
+        <a href="#contact" class="hover:text-accent-light transition-colors">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section id="hero" class="min-h-screen flex items-center justify-center px-6">
+    <div class="text-center max-w-2xl">
+      <h1 class="text-4xl sm:text-6xl font-bold text-white tracking-tight leading-tight">
+        Park Chang Hyun
+      </h1>
+      <p class="mt-4 text-lg sm:text-xl text-accent-light">
+        Machine Vision Developer &amp; Entrepreneur
+      </p>
+      <a href="#about" class="inline-block mt-10 px-6 py-3 rounded-full border border-accent text-accent hover:bg-accent hover:text-white transition-all text-sm">
+        Learn More
+      </a>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="py-24 px-6">
+    <div class="max-w-3xl mx-auto fade-in">
+      <h2 class="text-2xl sm:text-3xl font-bold text-white mb-6">About Me</h2>
+      <p class="leading-relaxed text-gray-400">
+        I'm a developer and entrepreneur specializing in machine vision systems.
+        With a deep focus on bridging AI and real-world manufacturing,
+        I build solutions that bring precision, speed, and reliability
+        to industrial inspection and factory automation.
+        My work sits at the intersection of computer vision, deep learning,
+        and production-grade engineering.
+      </p>
+    </div>
+  </section>
+
+  <!-- Tech Stack -->
+  <section id="stack" class="py-24 px-6 bg-surface">
+    <div class="max-w-3xl mx-auto">
+      <h2 class="text-2xl sm:text-3xl font-bold text-white mb-10 fade-in">Tech Stack</h2>
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
+        <a href="https://www.python.org" target="_blank" rel="noopener" class="fade-in bg-dark border border-white/5 rounded-xl p-6 text-center hover:border-accent/40 transition-colors block">
+          <div class="text-3xl mb-3">🐍</div>
+          <span class="text-white font-medium">Python</span>
+        </a>
+        <a href="https://pytorch.org" target="_blank" rel="noopener" class="fade-in bg-dark border border-white/5 rounded-xl p-6 text-center hover:border-accent/40 transition-colors block">
+          <div class="text-3xl mb-3">🤖</div>
+          <span class="text-white font-medium">AI</span>
+        </a>
+        <a href="https://opencv.org" target="_blank" rel="noopener" class="fade-in bg-dark border border-white/5 rounded-xl p-6 text-center hover:border-accent/40 transition-colors block">
+          <div class="text-3xl mb-3">🖼️</div>
+          <span class="text-white font-medium">Image Processing</span>
+        </a>
+        <a href="https://scikit-learn.org" target="_blank" rel="noopener" class="fade-in bg-dark border border-white/5 rounded-xl p-6 text-center hover:border-accent/40 transition-colors block">
+          <div class="text-3xl mb-3">🧠</div>
+          <span class="text-white font-medium">Machine Learning</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="py-24 px-6">
+    <div class="max-w-3xl mx-auto">
+      <h2 class="text-2xl sm:text-3xl font-bold text-white mb-10 fade-in">Projects</h2>
+      <div class="grid sm:grid-cols-2 gap-6">
+        <div class="fade-in bg-surface border border-white/5 rounded-xl p-8 hover:border-accent/40 transition-colors">
+          <h3 class="text-xl font-semibold text-white mb-3">Factory Automation</h3>
+          <p class="text-gray-400 text-sm leading-relaxed">
+            End-to-end vision system for automated manufacturing lines.
+            Real-time defect detection and process monitoring
+            that reduces downtime and improves product quality.
+          </p>
+        </div>
+        <div class="fade-in bg-surface border border-white/5 rounded-xl p-8 hover:border-accent/40 transition-colors">
+          <h3 class="text-xl font-semibold text-white mb-3">Auto Inspection</h3>
+          <p class="text-gray-400 text-sm leading-relaxed">
+            AI-powered visual inspection platform for quality control.
+            High-speed image analysis with deep learning models
+            that catch defects human inspectors miss.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-24 px-6 bg-surface">
+    <div class="max-w-3xl mx-auto text-center fade-in">
+      <h2 class="text-2xl sm:text-3xl font-bold text-white mb-4">Get in Touch</h2>
+      <p class="text-gray-400 mb-8">Interested in working together? Reach out.</p>
+      <a href="mailto:my_name@gmail.com" class="inline-block px-8 py-3 bg-accent hover:bg-accent-light text-white font-medium rounded-full transition-colors">
+        my_name@gmail.com
+      </a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-8 px-6 border-t border-white/5">
+    <div class="max-w-3xl mx-auto text-center text-sm text-gray-600">
+      &copy; 2026 Park Chang Hyun. All rights reserved.
+    </div>
+  </footer>
+
+  <!-- Scroll animations -->
+  <script>
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.15 });
+
+    document.querySelectorAll('.fade-in').forEach((el) => observer.observe(el));
+  </script>
+</body>
+</html>
